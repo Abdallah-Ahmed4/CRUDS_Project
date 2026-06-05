@@ -1,0 +1,238 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:rgb(52,48,48);
+    transition:0.3s ease;
+}
+
+.curd .container{
+    width:min(90%,1200px);
+    margin:auto;
+    position:relative;
+}
+
+/* ================= TITLE ================= */
+
+.title{
+    color:white;
+    text-align:center;
+    margin-bottom:40px;
+    font-family:'Franklin Gothic Medium','Arial Narrow',Arial,sans-serif;
+}
+
+.title h2{
+    font-size:35px;
+    margin:10px 0;
+}
+
+.title p{
+    font-size:20px;
+    color:rgb(180,180,180);
+}
+
+/* ================= INPUTS ================= */
+
+.curd input{
+    width:100%;
+    height:40px;
+    border:none;
+    margin:5px 0;
+    outline:none;
+    padding:5px 10px;
+    color:white;
+    background-color:rgb(31,28,28);
+    border-radius:5px;
+}
+
+.curd input:focus{
+    transform:scale(1.03);
+        background-color:rgb(15, 14, 14);
+
+}
+
+/* ================= PRICE SECTION ================= */
+
+.values{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    align-items:center;
+}
+
+.values input{
+    flex:1 1 120px;
+    min-width:120px;
+}
+
+.Total{
+    background-color:brown;
+    color:white;
+    padding:10px;
+    font-weight:bold;
+    letter-spacing:1px;
+    min-width:120px;
+    text-align:center;
+    border-radius:5px;
+}
+
+.Total::before{
+    content:"Total : ";
+}
+
+/* ================= BUTTONS ================= */
+
+button{
+    background-color:rgb(91,13,163);
+    color:white;
+    border:none;
+    outline:none;
+    height:40px;
+    border-radius:30px;
+    font-size:17px;
+    cursor:pointer;
+    margin-top:10px;
+    margin-bottom:10px;
+    transition:.3s;
+}
+
+button:hover{
+ background-color:rgb(67, 7, 122);
+
+}
+
+.curd button{
+    width:100%;
+}
+
+/* ================= SEARCH BUTTONS ================= */
+
+.btns-search{
+    display:flex;
+    gap:10px;
+}
+
+.btns-search button{
+    flex:1;
+}
+
+/* ================= TABLE ================= */
+
+.table-container{
+    width:100%;
+    overflow-x:auto;
+}
+
+.creation{
+    width:100%;
+    color:white;
+    font-family:'Franklin Gothic Medium','Arial Narrow',Arial,sans-serif;
+    letter-spacing:1px;
+    text-align:center;
+    margin-top:20px;
+    border-collapse:collapse;
+    min-width:900px;
+}
+
+.creation th,
+.creation td{
+    padding:10px;
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.update{
+    padding:10px;
+}
+
+#deleteAll{
+    margin-top:15px;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width:768px){
+
+    .curd .container{
+        width:95%;
+    }
+
+    .title h2{
+        font-size:28px;
+    }
+
+    .title p{
+        font-size:16px;
+    }
+
+    /* Inputs الأسعار */
+
+    .values{
+        display:flex;
+        flex-wrap:wrap;
+        gap:10px;
+    }
+
+    .values input{
+        flex:1 1 calc(50% - 10px);
+        min-width:130px;
+
+    }
+
+    .Total{
+        width:100%;
+        min-width:100%;
+    }
+    /* أزرار البحث */
+
+    .btns-search{
+        flex-direction:row;
+    }
+
+    .btns-search button{
+        width:50%;
+    }
+
+    button{
+        font-size:14px;
+    }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width:480px){
+
+    .title h2{
+        font-size:24px;
+    }
+
+    .title p{
+        font-size:14px;
+    }
+
+    .values input{
+        flex:1 1 100%;
+    }
+
+    .curd input{
+        font-size:14px;
+    }
+
+    button{
+        font-size:13px;
+    }
+}
+/* TABLE (desktop) */
+.table-container{
+    width:100%;
+}
+
+.creation{
+    width:100%;
+    border-collapse:collapse;
+}
+
+
+
